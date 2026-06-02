@@ -279,17 +279,17 @@ export default function GymWebsite() {
               </h3>
 
               <p className="mt-4 text-cyan-100">
-                +91 98765 43210
+                +91 8969191361
               </p>
             </div>
 
             <div className="bg-white/10 backdrop-blur-xl rounded-3xl p-8">
               <h3 className="text-2xl font-bold">
-                ✉ Email
+                ✉ Owner
               </h3>
 
               <p className="mt-4 text-cyan-100">
-                manojkr@email.com
+                  Manoj Singh
               </p>
             </div>
 
